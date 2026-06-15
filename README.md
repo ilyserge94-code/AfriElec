@@ -10,7 +10,7 @@ AfriElec est un projet visant à améliorer l'accès et la gestion de l'électri
 
 ```bash
 # Cloner le dépôt
-git clone https://github.com/your-username/AfriElec.git
+git clone https://github.com/ilyserge94-code/AfriElec.git
 
 # Accéder au dossier
 cd AfriElec
